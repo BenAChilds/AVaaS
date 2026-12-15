@@ -6,7 +6,7 @@ toolchain go1.26.5
 
 require (
 	github.com/valkey-io/valkey-go v1.0.80
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	modernc.org/sqlite v1.64.0
 )
 
